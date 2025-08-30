@@ -1,0 +1,28 @@
+- [Sample analysis on E-commerce Sales Transaction](https://1drv.ms/x/c/bd235656bec2f6bc/EdUd2EKCy9FFtQYqQ6OkVYQBHBK6olxa4c-zUtH8WYcxTQ?e=A89647)
+    - Some of the excel formulas and features:
+        - SORT
+        - FILTER
+        - MAP
+        - LAMBDA
+        - LET
+        - IF
+        - Charts
+    - Analysis
+        - Average Selling Price (ASP)
+        - Number of orders per month
+    - [source data](https://www.kaggle.com/datasets/gabrielramos87/an-online-shop-business)
+- [Sample analysis on Advertisement - Click on Ad](https://1drv.ms/x/c/bd235656bec2f6bc/EVy0tI40uIVOgzlTnP08rTMBvlJFYSr4vkpgcDAiP6fcng?e=1GMe1N)
+    - Some of the excel formulas and features:
+        - LAMBDA
+        - LET
+        - COUNTIF
+        - AVERAGEIF
+        - STDEV.S
+        - FILTER
+        - text concatenation
+    - Analysis
+        - Conversion rate
+        - Percentage of population
+        - Mean
+        - Sample Standard Dev
+    - [source data](https://www.kaggle.com/datasets/gabrielsantello/advertisement-click-on-ad)
